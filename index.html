@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryzyk fizyk — pytania</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Gra pytań i odpowiedzi</p>
+      <h1>Ryzyk fizyk</h1>
+      <p>Wylosuj pytanie, odkryj odpowiedź i oznacz je jako użyte.</p>
+    </header>
+    <section class="card" aria-labelledby="question-label">
+      <p id="count" class="count"></p>
+      <h2 id="question-label">Pytanie</h2>
+      <p id="question" class="question">Wczytywanie pytań…</p>
+      <div id="answer-box" hidden>
+        <h2>Odpowiedź</h2>
+        <p id="answer" class="answer"></p>
+      </div>
+      <div class="actions">
+        <button id="reveal" type="button" disabled>Pokaż odpowiedź</button>
+        <button id="mark" type="button" class="secondary" disabled>Oznacz jako użyte</button>
+        <button id="draw" type="button" class="secondary" disabled>Losuj kolejne</button>
+      </div>
+    </section>
+    <p id="status" role="status" aria-live="polite"></p>
+    <button id="reset" type="button" class="reset" disabled>Resetuj oznaczenia</button>
+    <p class="hint">Oznaczenia są zapisywane tylko w tej przeglądarce.</p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
