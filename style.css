@@ -22,3 +22,13 @@ button:disabled { opacity: .48; cursor: not-allowed; }
 button:focus-visible { outline: 3px solid #f5a623; outline-offset: 3px; }
 #status { min-height: 1.5em; }
 .hint { color: #52617b; font-size: .9rem; }
+
+@media (max-width: 600px) {
+  main { padding: 24px 16px; }
+  header > p:last-child { line-height: 1.5; }
+  .card { margin-top: 20px; padding: 20px 16px; }
+  .question, .answer { font-size: 1.2rem; }
+  .actions { flex-direction: column; margin-top: 24px; }
+  .actions button { width: 100%; min-height: 48px; }
+  button.reset { min-height: 48px; }
+}
